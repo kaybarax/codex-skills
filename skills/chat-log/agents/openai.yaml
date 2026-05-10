@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chat Log"
+  short_description: "Short alias for logging and finding Codex chat archives."
+  default_prompt: "Use this short alias to start or continue a Codex conversation log, or find and reuse prior chat logs."

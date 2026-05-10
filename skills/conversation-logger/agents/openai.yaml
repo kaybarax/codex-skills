@@ -1,0 +1,4 @@
+interface:
+  display_name: "Conversation Logger"
+  short_description: "Create, search, and reuse timestamped Markdown logs for Codex chats."
+  default_prompt: "Use this skill to create or continue a timestamped Markdown archive for the current Codex conversation, and to find or reuse prior chat logs."
