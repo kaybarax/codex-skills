@@ -4,6 +4,8 @@ set -euo pipefail
 repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 codex_home="${CODEX_HOME:-$HOME/.codex}"
 skills_dir="$codex_home/skills"
+echo "CODEX_HOME: $codex_home"
+echo "Skills directory: $skills_dir"
 
 mkdir -p "$skills_dir"
 rm -rf "$skills_dir/conversation-logger" "$skills_dir/chat-log"
