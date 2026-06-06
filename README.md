@@ -88,6 +88,41 @@ printf 'hello from a manual user turn\n' | \
   --slug manual-smoke-test
 ```
 
+## Validation Workflow
+
+Before opening a PR, smoke-test all skills and helper scripts:
+
+```bash
+# Syntax-check all Python scripts
+python3 -m py_compile skills/conversation-logger/scripts/*.py
+
+# Syntax-check the install script
+bash -n scripts/install.sh
+
+# Verify argument parsing
+python3 skills/conversation-logger/scripts/log_turn.py --help
+python3 skills/conversation-logger/scripts/find_logs.py --help
+
+# Dry-run the install script
+CODEX_HOME=/tmp/codex-test-home bash scripts/install.sh
+
+# Confirm scripts are executable
+ls -l skills/conversation-logger/scripts/*.py
+```
+
+Then run an end-to-end smoke test of the logging pipeline:
+
+```bash
+CODEX_CHAT_LOG_ROOT=/tmp/codex-smoke-test \
+printf 'smoke test content\n' | \
+  python3 skills/conversation-logger/scripts/log_turn.py \
+  --role user \
+  --title 'PR smoke test' \
+  --slug pr-smoke-test
+```
+
+Verify the command exits 0. Before declaring the installation valid in CI or a local sandbox, ensure `CODEX_HOME` is set in the environment.
+
 ## Notes
 
 Codex skills are trigger-based, not guaranteed global background hooks. Start a chat with `$chat-log` when you want logging enabled for that conversation.
