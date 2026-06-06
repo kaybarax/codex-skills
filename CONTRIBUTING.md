@@ -11,6 +11,6 @@ Keep skills concise and portable.
 Validation command:
 
 ```bash
-python3 /path/to/quick_validate.py skills/conversation-logger
-python3 /path/to/quick_validate.py skills/chat-log
+python3 ./path/to/quick_validate.py skills/conversation-logger
+python3 ./path/to/quick_validate.py skills/chat-log
 ```
