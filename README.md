@@ -29,6 +29,22 @@ If your Codex home is somewhere else:
 CODEX_HOME=/path/to/.codex ./scripts/install.sh
 ```
 
+## Uninstall
+
+The installer places skills into `$CODEX_HOME/skills/conversation-logger` and `$CODEX_HOME/skills/chat-log`. To remove them, simply delete those two directories — no scripts need to be changed.
+
+Default location:
+
+```bash
+rm -rf ~/.codex/skills/conversation-logger ~/.codex/skills/chat-log
+```
+
+Custom CODEX_HOME:
+
+```bash
+rm -rf $CODEX_HOME/skills/conversation-logger $CODEX_HOME/skills/chat-log
+```
+
 ## Configure Log Location
 
 The default archive root is:
