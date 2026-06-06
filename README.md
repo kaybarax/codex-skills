@@ -91,3 +91,18 @@ printf 'hello from a manual user turn\n' | \
 ## Notes
 
 Codex skills are trigger-based, not guaranteed global background hooks. Start a chat with `$chat-log` when you want logging enabled for that conversation.
+
+## Troubleshooting
+
+### Installation
+
+- **Verify `CODEX_HOME`** — run `echo $CODEX_HOME`. If unset, the installer defaults to `$HOME/.codex`. Confirm this matches where your Codex config lives.
+- **Confirm skills were installed** — check that `$CODEX_HOME/skills/conversation-logger/scripts/log_turn.py` exists (or the default path `~/.codex/skills/conversation-logger/scripts/log_turn.py`).
+- **Skills not found** — the most common cause is `CODEX_HOME` pointing to the wrong directory. Run the installer again with the correct path: `CODEX_HOME=/path/to/.codex ./scripts/install.sh`.
+
+### Logging Configuration
+
+- **Verify `CODEX_CHAT_LOG_ROOT`** — run `echo $CODEX_CHAT_LOG_ROOT`. If unset, logs go to `~/workspace/codex-workspace` by default.
+- **Check the directory exists** — run `ls -d "$CODEX_CHAT_LOG_ROOT"` (or `ls -d ~/workspace/codex-workspace` if the variable is not set). The directory is created automatically on first write, but verifying early catches misconfiguration.
+- **Make it persistent** — add `export CODEX_CHAT_LOG_ROOT=/your/path` to your shell profile (`~/.bashrc`, `~/.zshrc`, or `~/.codexrc`) so the variable is set every time Codex runs.
+- **Env var not picked up** — if Codex runs from a non-interactive shell, the variable must be set in a file that is always sourced (e.g., `~/.codexrc` or `~/.pam_environment`). A common gotcha is setting it only in an interactive shell config that is skipped by background or launchd processes.
