@@ -10,6 +10,8 @@ Keep skills concise and portable.
 
 Validation command:
 
+`quick_validate.py` is provided by the upstream Codex skills tooling; replace `/path/to/` with the actual clone location.
+
 ```bash
 python3 /path/to/quick_validate.py skills/conversation-logger
 python3 /path/to/quick_validate.py skills/chat-log
