@@ -8,7 +8,9 @@ Keep skills concise and portable.
 - Put deterministic behavior in scripts under `skills/conversation-logger/scripts`.
 - Validate skills before opening a pull request.
 
-Validation command:
+> **Note:** `/path/to/quick_validate.py` is a placeholder — replace it with the actual path to `quick_validate.py` in your local checkout (available under `skills/skill-creator/scripts/`).
+
+Validation commands:
 
 ```bash
 python3 /path/to/quick_validate.py skills/conversation-logger
