@@ -91,3 +91,7 @@ printf 'hello from a manual user turn\n' | \
 ## Notes
 
 Codex skills are trigger-based, not guaranteed global background hooks. Start a chat with `$chat-log` when you want logging enabled for that conversation.
+
+## Contributors
+
+Validation-only changes (e.g., fixing typos, clarifying docs, adjusting whitespace) are welcome. For functional changes, please open an issue first to discuss the approach.
