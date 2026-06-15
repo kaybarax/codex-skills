@@ -71,6 +71,8 @@ $chat-log summarize my recent Codex chats
 
 ## Direct Helper Commands
 
+> **Note**: When adapting these examples, use `CODEX_CHAT_LOG_ROOT` instead of hardcoded absolute paths to locate the archive root.
+
 ```bash
 ~/.codex/skills/conversation-logger/scripts/find_logs.py recent
 ~/.codex/skills/conversation-logger/scripts/find_logs.py search "some topic"

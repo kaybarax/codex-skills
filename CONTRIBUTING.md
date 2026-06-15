@@ -2,8 +2,8 @@
 
 Keep skills concise and portable.
 
-- Do not hardcode personal absolute paths.
-- Prefer `CODEX_CHAT_LOG_ROOT` for archive location overrides.
+- Do not hardcode personal absolute paths in examples or code.
+- Use `CODEX_CHAT_LOG_ROOT` instead of hardcoded paths for the archive location.
 - Keep `SKILL.md` focused on instructions Codex needs at runtime.
 - Put deterministic behavior in scripts under `skills/conversation-logger/scripts`.
 - Validate skills before opening a pull request.
