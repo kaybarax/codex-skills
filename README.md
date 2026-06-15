@@ -43,6 +43,8 @@ To use a different location, set:
 export CODEX_CHAT_LOG_ROOT=/path/to/codex-workspace
 ```
 
+> **Troubleshooting**: If logs are not being saved, verify that `CODEX_CHAT_LOG_ROOT` is set correctly and reinstall the skills with `./scripts/install.sh`.
+
 ## Usage
 
 Start logging a new chat:
