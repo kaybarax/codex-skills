@@ -45,6 +45,15 @@ export CODEX_CHAT_LOG_ROOT=/path/to/codex-workspace
 
 ## Usage
 
+## Validation
+
+Before opening a pull request, run the validation commands from CONTRIBUTING.md to ensure the skills are working correctly. Use:
+
+- `python3 /path/to/quick_validate.py skills/conversation-logger`
+- `python3 /path/to/quick_validate.py skills/chat-log`
+
+This ensures the skills are functioning as expected.
+
 Start logging a new chat:
 
 ```text
