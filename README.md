@@ -91,3 +91,5 @@ printf 'hello from a manual user turn\n' | \
 ## Notes
 
 Codex skills are trigger-based, not guaranteed global background hooks. Start a chat with `$chat-log` when you want logging enabled for that conversation.
+
+- HEPA DeepSeek live matrix validation: cloud worker and cloud reviewer completed. Run git diff --check. Do not include local file paths.
