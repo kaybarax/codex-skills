@@ -43,6 +43,12 @@ To use a different location, set:
 export CODEX_CHAT_LOG_ROOT=/path/to/codex-workspace
 ```
 
+## Validation
+
+Before opening a pull request, run the validation commands documented in
+`CONTRIBUTING.md` for the current skill targets:
+`skills/conversation-logger` and `skills/chat-log`.
+
 ## Usage
 
 Start logging a new chat:
