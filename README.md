@@ -69,6 +69,10 @@ Summarize recent archived chats:
 $chat-log summarize my recent Codex chats
 ```
 
+### Benchmark Validation
+
+Doc-only benchmark changes should be validated with `git diff --check`.
+
 ## Direct Helper Commands
 
 ```bash
