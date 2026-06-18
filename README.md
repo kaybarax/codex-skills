@@ -91,3 +91,7 @@ printf 'hello from a manual user turn\n' | \
 ## Notes
 
 Codex skills are trigger-based, not guaranteed global background hooks. Start a chat with `$chat-log` when you want logging enabled for that conversation.
+
+### Benchmark Validation
+
+Skill changes should preserve benchmark evidence discipline. Run `git diff --check` to validate that changes follow proper commit message conventions and maintain the integrity of the benchmarking system.
