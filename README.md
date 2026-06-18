@@ -2,6 +2,8 @@
 
 Shareable Codex skills for Markdown chat logging and cross-chat context lookup.
 
+- HEPA hybrid live matrix validation: local Qwen worker and DeepSeek reviewer completed. Run git diff --check.
+
 ## Included Skills
 
 - `chat-log`: short user-facing trigger. Start a chat with `$chat-log`.
