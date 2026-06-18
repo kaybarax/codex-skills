@@ -47,6 +47,10 @@ export CODEX_CHAT_LOG_ROOT=/path/to/codex-workspace
 
 Start logging a new chat:
 
+### Benchmark Validation
+
+Doc-only benchmark changes should be validated with `git diff --check`.
+
 ```text
 $chat-log Help me debug this repo.
 ```
@@ -69,7 +73,7 @@ Summarize recent archived chats:
 $chat-log summarize my recent Codex chats
 ```
 
-## Direct Helper Commands
+; Direct Helper Commands
 
 ```bash
 ~/.codex/skills/conversation-logger/scripts/find_logs.py recent
