@@ -91,3 +91,7 @@ printf 'hello from a manual user turn\n' | \
 ## Notes
 
 Codex skills are trigger-based, not guaranteed global background hooks. Start a chat with `$chat-log` when you want logging enabled for that conversation.
+
+## HEPA Validation Smoke
+
+This validation-only documentation change was produced by HEPA.
