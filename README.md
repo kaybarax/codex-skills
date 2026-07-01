@@ -88,6 +88,10 @@ printf 'hello from a manual user turn\n' | \
   --slug manual-smoke-test
 ```
 
+## HEPA Cloud Stress Validation
+
+This repository is periodically validated under HEPA cloud stress workloads to verify skill installation, log archival, and cross-chat context lookup remain reliable under concurrent execution.
+
 ## Notes
 
 Codex skills are trigger-based, not guaranteed global background hooks. Start a chat with `$chat-log` when you want logging enabled for that conversation.
