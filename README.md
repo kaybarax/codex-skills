@@ -91,3 +91,13 @@ printf 'hello from a manual user turn\n' | \
 ## Notes
 
 Codex skills are trigger-based, not guaranteed global background hooks. Start a chat with `$chat-log` when you want logging enabled for that conversation.
+
+## Local Validation
+
+Before opening a PR, run:
+
+```bash
+git diff --check
+```
+
+This will highlight any whitespace or formatting issues.
